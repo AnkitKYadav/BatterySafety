@@ -1,0 +1,21 @@
+/BatterySafety$ python src/test.py mlp_large_v1
+Testing on device: cuda
+Testing mlp_large_v1: 100%|██████████████████████████████████████| 40/40 [00:12<00:00,  3.25it/s]
+
+==================================================
+PERFORMANCE ANALYSIS: MLP_LARGE_V1
+==================================================
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      Normal     0.8224    0.7521    0.7857      3441
+    Abnormal     0.5657    0.6653    0.6114      1670
+
+    accuracy                         0.7237      5111
+   macro avg     0.6940    0.7087    0.6986      5111
+weighted avg     0.7385    0.7237    0.7287      5111
+
+
+Confusion matrix saved to 'workspace/mlp_large_v1/final_confusion_matrix.png'
+

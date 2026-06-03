@@ -1,0 +1,15 @@
+# configs/rf_config.yaml
+
+name: random_forest_v1
+architecture: random_forest
+
+# Samples to load into memory for training.
+num_samples_for_training: 5000000
+
+# Model Parameters for RandomForestClassifier
+sklearn_params:
+  n_estimators: 5000
+  max_depth: 500
+  min_samples_leaf: 200
+  n_jobs: -1
+  verbose: 2

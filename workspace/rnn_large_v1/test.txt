@@ -1,0 +1,20 @@
+/BatterySafety$ python src/test.py rnn_large_v1
+Testing on device: cuda
+Testing rnn_large_v1: 100%|███████████████████████████████████████| 40/40 [00:16<00:00,  2.50it/s]
+
+==================================================
+PERFORMANCE ANALYSIS: RNN_LARGE_V1
+==================================================
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      Normal     0.7338    0.8791    0.7999      3433
+    Abnormal     0.5842    0.3474    0.4357      1678
+
+    accuracy                         0.7046      5111
+   macro avg     0.6590    0.6133    0.6178      5111
+weighted avg     0.6847    0.7046    0.6803      5111
+
+
+Confusion matrix saved to 'workspace/rnn_large_v1/final_confusion_matrix.png'

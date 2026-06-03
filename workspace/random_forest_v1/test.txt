@@ -1,0 +1,37 @@
+/BatterySafetyt$ python src/test.py random_forest_v1
+Loading scikit-learn model: random_forest
+Loading test data into memory for scikit-learn model...
+Using 5,111 samples for testing (requested: 100,000, available: 5,111)
+Preparing test data: 100%|███████████████████████████████| 5111/5111 [00:07<00:00, 664.35it/s]
+Running predictions...
+[Parallel(n_jobs=16)]: Using backend ThreadingBackend with 16 concurrent workers.
+[Parallel(n_jobs=16)]: Done   9 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=16)]: Done 130 tasks      | elapsed:    0.0s
+[Parallel(n_jobs=16)]: Done 333 tasks      | elapsed:    0.1s
+[Parallel(n_jobs=16)]: Done 616 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=16)]: Done 981 tasks      | elapsed:    0.2s
+[Parallel(n_jobs=16)]: Done 1426 tasks      | elapsed:    0.3s
+[Parallel(n_jobs=16)]: Done 1953 tasks      | elapsed:    0.5s
+[Parallel(n_jobs=16)]: Done 2560 tasks      | elapsed:    0.6s
+[Parallel(n_jobs=16)]: Done 3249 tasks      | elapsed:    0.8s
+[Parallel(n_jobs=16)]: Done 4018 tasks      | elapsed:    1.0s
+[Parallel(n_jobs=16)]: Done 4869 tasks      | elapsed:    1.2s
+[Parallel(n_jobs=16)]: Done 5000 out of 5000 | elapsed:    1.2s finished
+
+==================================================
+PERFORMANCE ANALYSIS: RANDOM_FOREST_V1
+==================================================
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      Normal     0.8121    0.7739    0.7926      3441
+    Abnormal     0.5753    0.6311    0.6019      1670
+
+    accuracy                         0.7273      5111
+   macro avg     0.6937    0.7025    0.6973      5111
+weighted avg     0.7348    0.7273    0.7303      5111
+
+
+Confusion matrix saved to 'workspace/random_forest_v1/final_confusion_matrix.png'
+

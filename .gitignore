@@ -1,0 +1,23 @@
+cat << 'EOF' > .gitignore
+# Ignore Data
+data/
+
+# Ignore Model Weights and Checkpoints
+workspace/**/*.pth
+workspace/**/*.ckpt
+workspace/**/*.joblib
+
+# Ignore Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore Virtual Environments
+venv/
+env/
+.env
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+EOF

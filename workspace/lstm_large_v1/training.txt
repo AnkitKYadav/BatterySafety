@@ -1,0 +1,46 @@
+/BatterySafety$ python src/train.py configs/lstm_config.yaml --resume
+Using device: cuda
+Resuming training from checkpoint: workspace/lstm_large_v1/latest_model.pth
+Epoch 27/50: 100%|██████████████| 352/352 [03:12<00:00,  1.83it/s, cls_loss=0.484, loss=0.484]
+Epoch 28/50: 100%|██████████████| 352/352 [03:12<00:00,  1.83it/s, cls_loss=0.521, loss=0.521]
+Epoch 29/50:  22%|███▋             | 77/352 [00:43<02:31,  1.81it/s, cls_loss=0.43, loss=0.43]
+Validation at 1,300,096 examples: Val Loss=0.5200, Val Acc=0.7400                             
+Epoch 29/50: 100%|██████████████| 352/352 [03:17<00:00,  1.78it/s, cls_loss=0.552, loss=0.552]
+Epoch 30/50: 100%|██████████████| 352/352 [03:12<00:00,  1.83it/s, cls_loss=0.621, loss=0.621]
+Epoch 31/50:  44%|██████▏       | 155/352 [01:26<01:47,  1.83it/s, cls_loss=0.524, loss=0.524]
+Validation at 1,400,192 examples: Val Loss=0.5554, Val Acc=0.7290                             
+Epoch 31/50: 100%|██████████████| 352/352 [03:16<00:00,  1.79it/s, cls_loss=0.584, loss=0.584]
+Epoch 32/50: 100%|████████████████| 352/352 [03:12<00:00,  1.83it/s, cls_loss=0.41, loss=0.41]
+Epoch 33/50:  66%|█████████▎    | 233/352 [02:08<01:04,  1.84it/s, cls_loss=0.529, loss=0.529]
+Validation at 1,500,288 examples: Val Loss=0.5304, Val Acc=0.7610                             
+Epoch 33/50: 100%|████████████████| 352/352 [03:19<00:00,  1.77it/s, cls_loss=0.53, loss=0.53]
+Epoch 34/50: 100%|██████████████| 352/352 [03:14<00:00,  1.81it/s, cls_loss=0.476, loss=0.476]
+Epoch 35/50:  88%|████████████▎ | 311/352 [02:55<00:22,  1.82it/s, cls_loss=0.585, loss=0.585]
+Validation at 1,600,384 examples: Val Loss=0.5607, Val Acc=0.7020                             
+Epoch 35/50: 100%|████████████████| 352/352 [03:22<00:00,  1.74it/s, cls_loss=0.57, loss=0.57]
+Epoch 36/50: 100%|██████████████| 352/352 [03:14<00:00,  1.81it/s, cls_loss=0.559, loss=0.559]
+Epoch 37/50: 100%|██████████████| 352/352 [03:14<00:00,  1.81it/s, cls_loss=0.354, loss=0.354]
+Epoch 38/50:  11%|█▌             | 37/352 [00:22<02:53,  1.82it/s, cls_loss=0.633, loss=0.633]
+Validation at 1,700,480 examples: Val Loss=0.5652, Val Acc=0.7660                             
+Epoch 38/50: 100%|██████████████| 352/352 [03:20<00:00,  1.76it/s, cls_loss=0.482, loss=0.482]
+Epoch 39/50: 100%|██████████████| 352/352 [04:51<00:00,  1.21it/s, cls_loss=0.554, loss=0.554]
+Epoch 40/50:  33%|████▌         | 115/352 [01:22<02:10,  1.82it/s, cls_loss=0.472, loss=0.472]
+Validation at 1,800,576 examples: Val Loss=0.5144, Val Acc=0.7470                             
+Epoch 40/50: 100%|██████████████| 352/352 [03:36<00:00,  1.62it/s, cls_loss=0.607, loss=0.607]
+Epoch 41/50: 100%|██████████████| 352/352 [03:14<00:00,  1.81it/s, cls_loss=0.561, loss=0.561]
+Epoch 42/50:  55%|███████▋      | 193/352 [01:46<01:26,  1.83it/s, cls_loss=0.412, loss=0.412]
+Validation at 1,900,672 examples: Val Loss=0.5090, Val Acc=0.7660                             
+Epoch 42/50: 100%|██████████████| 352/352 [03:17<00:00,  1.78it/s, cls_loss=0.583, loss=0.583]
+Epoch 43/50: 100%|██████████████| 352/352 [03:13<00:00,  1.82it/s, cls_loss=0.483, loss=0.483]
+Epoch 44/50:  77%|██████████▊   | 271/352 [02:29<00:44,  1.81it/s, cls_loss=0.578, loss=0.578]
+Validation at 2,000,768 examples: Val Loss=0.5288, Val Acc=0.7400                             
+Epoch 44/50: 100%|██████████████| 352/352 [03:17<00:00,  1.78it/s, cls_loss=0.448, loss=0.448]
+Epoch 45/50: 100%|██████████████| 352/352 [03:11<00:00,  1.84it/s, cls_loss=0.552, loss=0.552]
+Epoch 46/50:  99%|█████████████▉| 349/352 [03:09<00:01,  1.86it/s, cls_loss=0.521, loss=0.521]
+Validation at 2,100,864 examples: Val Loss=0.5130, Val Acc=0.7480                             
+Epoch 46/50: 100%|████████████████| 352/352 [03:14<00:00,  1.81it/s, cls_loss=0.53, loss=0.53]
+Epoch 47/50: 100%|██████████████| 352/352 [03:10<00:00,  1.84it/s, cls_loss=0.506, loss=0.506]
+Epoch 48/50: 100%|██████████████| 352/352 [03:13<00:00,  1.82it/s, cls_loss=0.544, loss=0.544]
+Epoch 49/50:  21%|███▏           | 75/352 [00:42<02:31,  1.83it/s, cls_loss=0.547, loss=0.547]
+Validation at 2,200,960 examples: Val Loss=0.5258, Val Acc=0.7480                             
+Epoch 49/50:  41%|██████▋         | 146/352 [01:25<01:52,  1.83it/s, cls_loss=0.53, loss=0.53]

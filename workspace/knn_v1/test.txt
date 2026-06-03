@@ -1,0 +1,24 @@
+/BatterySafety$ python src/test.py knn_v1
+Loading scikit-learn model: knn
+Loading test data into memory for scikit-learn model...
+Using 5,111 samples for testing (requested: 100,000, available: 5,111)
+Preparing test data: 100%|███████████████████████████████| 5111/5111 [00:12<00:00, 409.55it/s]
+Running predictions...
+
+==================================================
+PERFORMANCE ANALYSIS: KNN_V1
+==================================================
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      Normal     0.7559    0.8765    0.8117      3416
+    Abnormal     0.6330    0.4295    0.5118      1695
+
+    accuracy                         0.7282      5111
+   macro avg     0.6945    0.6530    0.6617      5111
+weighted avg     0.7151    0.7282    0.7122      5111
+
+
+Confusion matrix saved to 'workspace/knn_v1/final_confusion_matrix.png'
+

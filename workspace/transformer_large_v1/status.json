@@ -1,0 +1,5 @@
+{
+  "examples_trained": 4503424,
+  "best_val_accuracy": 0.76,
+  "best_val_loss": 0.5697899198532105
+}

@@ -1,0 +1,202 @@
+/BatterySafety$ python src/train.py configs/transformer_config.yaml --resume
+Using device: cuda
+No checkpoint found, starting from scratch.
+Epoch 1/10: 100%|███████████████| 352/352 [02:49<00:00,  2.07it/s, cls_loss=0.719, loss=0.719]
+Epoch 2/10: 100%|███████████████| 352/352 [02:50<00:00,  2.07it/s, cls_loss=0.812, loss=0.812]
+Epoch 3/10:  22%|███▌            | 77/352 [00:38<02:14,  2.05it/s, cls_loss=0.613, loss=0.613]
+Validation at 100,096 examples: Val Loss=0.5783, Val Acc=0.7240                               
+Epoch 3/10: 100%|███████████████| 352/352 [02:55<00:00,  2.00it/s, cls_loss=0.742, loss=0.742]
+Epoch 4/10: 100%|███████████████| 352/352 [02:51<00:00,  2.06it/s, cls_loss=0.695, loss=0.695]
+Epoch 5/10:  44%|██████▌        | 155/352 [01:16<01:35,  2.07it/s, cls_loss=0.605, loss=0.605]
+Validation at 200,192 examples: Val Loss=0.6159, Val Acc=0.7300                               
+Epoch 5/10: 100%|███████████████| 352/352 [02:55<00:00,  2.01it/s, cls_loss=0.517, loss=0.517]
+Epoch 6/10: 100%|███████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.524, loss=0.524]
+Epoch 7/10:  66%|█████████▉     | 233/352 [01:54<00:57,  2.06it/s, cls_loss=0.544, loss=0.544]
+Validation at 300,288 examples: Val Loss=0.6145, Val Acc=0.7250                               
+Epoch 7/10: 100%|███████████████| 352/352 [02:54<00:00,  2.02it/s, cls_loss=0.553, loss=0.553]
+Epoch 8/10: 100%|███████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.561, loss=0.561]
+Epoch 9/10:  88%|█████████████▎ | 311/352 [02:32<00:19,  2.07it/s, cls_loss=0.575, loss=0.575]
+Validation at 400,384 examples: Val Loss=0.6000, Val Acc=0.7220                               
+Epoch 9/10: 100%|███████████████| 352/352 [02:54<00:00,  2.01it/s, cls_loss=0.522, loss=0.522]
+Epoch 10/10: 100%|██████████████| 352/352 [02:50<00:00,  2.06it/s, cls_loss=0.534, loss=0.534]
+/BatterySafetyProject$ python src/train.py configs/transformer_config.yaml --resume
+Using device: cuda
+Resuming training from checkpoint: workspace/transformer_large_v1/latest_model.pth
+Epoch 9/20: 100%|███████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.634, loss=0.634]
+Epoch 10/20: 100%|██████████████| 352/352 [02:50<00:00,  2.07it/s, cls_loss=0.489, loss=0.489]
+Epoch 11/20:  21%|███▏           | 74/352 [00:37<02:13,  2.08it/s, cls_loss=0.563, loss=0.563]
+Validation at 500,096 examples: Val Loss=0.5922, Val Acc=0.7410                               
+Epoch 11/20: 100%|██████████████| 352/352 [02:54<00:00,  2.02it/s, cls_loss=0.683, loss=0.683]
+Epoch 12/20: 100%|████████████████| 352/352 [02:49<00:00,  2.08it/s, cls_loss=0.55, loss=0.55]
+Epoch 13/20:  43%|██████        | 152/352 [01:14<01:35,  2.09it/s, cls_loss=0.597, loss=0.597]
+Validation at 600,192 examples: Val Loss=0.5935, Val Acc=0.7370                               
+Epoch 13/20: 100%|██████████████| 352/352 [02:52<00:00,  2.04it/s, cls_loss=0.523, loss=0.523]
+Epoch 14/20: 100%|██████████████| 352/352 [02:49<00:00,  2.08it/s, cls_loss=0.655, loss=0.655]
+Epoch 15/20:  65%|█████████▏    | 230/352 [01:51<00:58,  2.08it/s, cls_loss=0.625, loss=0.625]
+Validation at 700,288 examples: Val Loss=0.5839, Val Acc=0.7290                               
+Epoch 15/20: 100%|██████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.625, loss=0.625]
+Epoch 16/20: 100%|██████████████| 352/352 [02:49<00:00,  2.08it/s, cls_loss=0.645, loss=0.645]
+Epoch 17/20:  88%|██████████████  | 308/352 [02:29<00:21,  2.08it/s, cls_loss=0.59, loss=0.59]
+Validation at 800,384 examples: Val Loss=0.5807, Val Acc=0.7330                               
+Epoch 17/20: 100%|██████████████| 352/352 [02:53<00:00,  2.03it/s, cls_loss=0.542, loss=0.542]
+Epoch 18/20: 100%|████████████████| 352/352 [02:49<00:00,  2.07it/s, cls_loss=0.56, loss=0.56]
+Epoch 19/20: 100%|██████████████████| 352/352 [02:50<00:00,  2.07it/s, cls_loss=0.5, loss=0.5]
+Epoch 20/20:  10%|█▋               | 34/352 [00:17<02:32,  2.09it/s, cls_loss=0.59, loss=0.59]
+Validation at 900,480 examples: Val Loss=0.5812, Val Acc=0.7280                               
+Epoch 20/20: 100%|██████████████| 352/352 [02:53<00:00,  2.03it/s, cls_loss=0.607, loss=0.607]
+/BatterySafetyProject$ python src/train.py configs/transformer_config.yaml --resume
+Using device: cuda
+Resuming training from checkpoint: workspace/transformer_large_v1/latest_model.pth
+Epoch 21/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.603, loss=0.603]
+Epoch 22/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.729, loss=0.729]
+Epoch 23/100:  21%|██▉           | 73/352 [00:36<02:14,  2.07it/s, cls_loss=0.574, loss=0.574]
+Validation at 1,000,064 examples: Val Loss=0.5724, Val Acc=0.7440                             
+Epoch 23/100: 100%|█████████████| 352/352 [02:54<00:00,  2.01it/s, cls_loss=0.627, loss=0.627]
+Epoch 24/100: 100%|█████████████| 352/352 [02:50<00:00,  2.06it/s, cls_loss=0.531, loss=0.531]
+Epoch 25/100:  43%|█████▌       | 151/352 [01:14<01:37,  2.06it/s, cls_loss=0.547, loss=0.547]
+Validation at 1,100,160 examples: Val Loss=0.5735, Val Acc=0.7430                             
+Epoch 25/100: 100%|█████████████| 352/352 [02:54<00:00,  2.01it/s, cls_loss=0.515, loss=0.515]
+Epoch 26/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.606, loss=0.606]
+Epoch 27/100:  65%|████████▍    | 229/352 [01:52<00:59,  2.07it/s, cls_loss=0.529, loss=0.529]
+Validation at 1,200,256 examples: Val Loss=0.5868, Val Acc=0.7310                             
+Epoch 27/100: 100%|█████████████| 352/352 [02:54<00:00,  2.02it/s, cls_loss=0.553, loss=0.553]
+Epoch 28/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.607, loss=0.607]
+Epoch 29/100:  87%|███████████▎ | 307/352 [02:29<00:21,  2.07it/s, cls_loss=0.595, loss=0.595]
+Validation at 1,300,352 examples: Val Loss=0.5848, Val Acc=0.7290                             
+Epoch 29/100: 100%|█████████████| 352/352 [02:53<00:00,  2.02it/s, cls_loss=0.514, loss=0.514]
+Epoch 30/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.414, loss=0.414]
+Epoch 31/100: 100%|█████████████| 352/352 [02:51<00:00,  2.06it/s, cls_loss=0.561, loss=0.561]
+Epoch 32/100:   9%|█▎            | 33/352 [00:17<02:34,  2.07it/s, cls_loss=0.551, loss=0.551]
+Validation at 1,400,448 examples: Val Loss=0.5666, Val Acc=0.7430                             
+Epoch 32/100: 100%|█████████████| 352/352 [02:53<00:00,  2.03it/s, cls_loss=0.564, loss=0.564]
+Epoch 33/100: 100%|█████████████| 352/352 [02:49<00:00,  2.08it/s, cls_loss=0.559, loss=0.559]
+Epoch 34/100:  32%|████         | 111/352 [00:54<01:55,  2.09it/s, cls_loss=0.533, loss=0.533]
+Validation at 1,500,544 examples: Val Loss=0.5673, Val Acc=0.7520                             
+Epoch 34/100: 100%|███████████████| 352/352 [02:52<00:00,  2.04it/s, cls_loss=0.59, loss=0.59]
+Epoch 35/100: 100%|█████████████| 352/352 [02:49<00:00,  2.08it/s, cls_loss=0.573, loss=0.573]
+Epoch 36/100:  54%|██████▉      | 189/352 [01:31<01:18,  2.08it/s, cls_loss=0.543, loss=0.543]
+Validation at 1,600,640 examples: Val Loss=0.5780, Val Acc=0.7340                             
+Epoch 36/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.573, loss=0.573]
+Epoch 37/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.722, loss=0.722]
+Epoch 38/100:  76%|█████████▊   | 267/352 [02:08<00:40,  2.09it/s, cls_loss=0.558, loss=0.558]
+Validation at 1,700,736 examples: Val Loss=0.5698, Val Acc=0.7600                             
+Epoch 38/100: 100%|█████████████| 352/352 [02:52<00:00,  2.04it/s, cls_loss=0.513, loss=0.513]
+Epoch 39/100: 100%|█████████████| 352/352 [02:48<00:00,  2.08it/s, cls_loss=0.571, loss=0.571]
+Epoch 40/100:  98%|████████████▋| 345/352 [02:45<00:03,  2.10it/s, cls_loss=0.576, loss=0.576]
+Validation at 1,800,832 examples: Val Loss=0.5690, Val Acc=0.7420                             
+Epoch 40/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.471, loss=0.471]
+Epoch 41/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.537, loss=0.537]
+Epoch 42/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.409, loss=0.409]
+Epoch 43/100:  20%|██▊           | 71/352 [00:35<02:13,  2.10it/s, cls_loss=0.563, loss=0.563]
+Validation at 1,900,928 examples: Val Loss=0.5722, Val Acc=0.7340                             
+Epoch 43/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.583, loss=0.583]
+Epoch 44/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.599, loss=0.599]
+Epoch 45/100:  42%|█████▌       | 149/352 [01:12<01:37,  2.09it/s, cls_loss=0.611, loss=0.611]
+Validation at 2,001,024 examples: Val Loss=0.5583, Val Acc=0.7440                             
+Epoch 45/100: 100%|███████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.58, loss=0.58]
+Epoch 46/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.687, loss=0.687]
+Epoch 47/100:  64%|████████▍    | 227/352 [01:49<00:59,  2.10it/s, cls_loss=0.539, loss=0.539]
+Validation at 2,101,120 examples: Val Loss=0.5618, Val Acc=0.7360                             
+Epoch 47/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.583, loss=0.583]
+Epoch 48/100: 100%|█████████████| 352/352 [02:48<00:00,  2.08it/s, cls_loss=0.439, loss=0.439]
+Epoch 49/100:  87%|███████████▎ | 305/352 [02:27<00:22,  2.09it/s, cls_loss=0.602, loss=0.602]
+Validation at 2,201,216 examples: Val Loss=0.6334, Val Acc=0.7080                             
+Epoch 49/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.487, loss=0.487]
+Epoch 50/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.506, loss=0.506]
+Epoch 51/100: 100%|█████████████| 352/352 [02:48<00:00,  2.08it/s, cls_loss=0.487, loss=0.487]
+Epoch 52/100:   9%|█▌                | 31/352 [00:16<02:33,  2.09it/s, cls_loss=0.6, loss=0.6]
+Validation at 2,301,312 examples: Val Loss=0.5833, Val Acc=0.7340                             
+Epoch 52/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.476, loss=0.476]
+Epoch 53/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.503, loss=0.503]
+Epoch 54/100:  31%|████▋          | 109/352 [00:53<01:56,  2.08it/s, cls_loss=0.55, loss=0.55]
+Validation at 2,401,408 examples: Val Loss=0.6050, Val Acc=0.7320                             
+Epoch 54/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.625, loss=0.625]
+Epoch 55/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.453, loss=0.453]
+Epoch 56/100:  53%|██████▉      | 187/352 [01:30<01:18,  2.10it/s, cls_loss=0.509, loss=0.509]
+Validation at 2,501,504 examples: Val Loss=0.5940, Val Acc=0.7290                             
+Epoch 56/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.411, loss=0.411]
+Epoch 57/100: 100%|█████████████| 352/352 [02:49<00:00,  2.08it/s, cls_loss=0.569, loss=0.569]
+Epoch 58/100:  75%|█████████▊   | 265/352 [02:07<00:41,  2.10it/s, cls_loss=0.498, loss=0.498]
+Validation at 2,601,600 examples: Val Loss=0.5776, Val Acc=0.7380                             
+Epoch 58/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.516, loss=0.516]
+Epoch 59/100: 100%|█████████████| 352/352 [02:49<00:00,  2.08it/s, cls_loss=0.699, loss=0.699]
+Epoch 60/100:  97%|████████████▋| 343/352 [02:45<00:04,  2.10it/s, cls_loss=0.509, loss=0.509]
+Validation at 2,701,696 examples: Val Loss=0.5952, Val Acc=0.7240                             
+Epoch 60/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.447, loss=0.447]
+Epoch 61/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.558, loss=0.558]
+Epoch 62/100: 100%|███████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.61, loss=0.61]
+Epoch 63/100:  20%|██▋           | 69/352 [00:34<02:14,  2.10it/s, cls_loss=0.537, loss=0.537]
+Validation at 2,801,792 examples: Val Loss=0.5923, Val Acc=0.7190                             
+Epoch 63/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.569, loss=0.569]
+Epoch 64/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.582, loss=0.582]
+Epoch 65/100:  42%|█████▍       | 147/352 [01:11<01:38,  2.09it/s, cls_loss=0.593, loss=0.593]
+Validation at 2,901,888 examples: Val Loss=0.6283, Val Acc=0.7040                             
+Epoch 65/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.611, loss=0.611]
+Epoch 66/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.656, loss=0.656]
+Epoch 67/100:  64%|████████▎    | 225/352 [01:48<01:00,  2.10it/s, cls_loss=0.684, loss=0.684]
+Validation at 3,001,984 examples: Val Loss=0.5940, Val Acc=0.7240                             
+Epoch 67/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.671, loss=0.671]
+Epoch 68/100: 100%|█████████████| 352/352 [02:49<00:00,  2.08it/s, cls_loss=0.645, loss=0.645]
+Epoch 69/100:  86%|███████████▏ | 303/352 [02:26<00:23,  2.09it/s, cls_loss=0.589, loss=0.589]
+Validation at 3,102,080 examples: Val Loss=0.5781, Val Acc=0.7370                             
+Epoch 69/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.637, loss=0.637]
+Epoch 70/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.522, loss=0.522]
+Epoch 71/100: 100%|█████████████| 352/352 [02:48<00:00,  2.10it/s, cls_loss=0.482, loss=0.482]
+Epoch 72/100:   8%|█▏            | 29/352 [00:15<02:33,  2.10it/s, cls_loss=0.592, loss=0.592]
+Validation at 3,202,176 examples: Val Loss=0.5932, Val Acc=0.7290                             
+Epoch 72/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.497, loss=0.497]
+Epoch 73/100: 100%|███████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.58, loss=0.58]
+Epoch 74/100:  30%|███▉         | 107/352 [00:52<01:56,  2.10it/s, cls_loss=0.606, loss=0.606]
+Validation at 3,302,272 examples: Val Loss=0.5954, Val Acc=0.7210                             
+Epoch 74/100: 100%|█████████████| 352/352 [02:51<00:00,  2.06it/s, cls_loss=0.584, loss=0.584]
+Epoch 75/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.677, loss=0.677]
+Epoch 76/100:  53%|██████▊      | 185/352 [01:29<01:19,  2.10it/s, cls_loss=0.544, loss=0.544]
+Validation at 3,402,368 examples: Val Loss=0.6048, Val Acc=0.7160                             
+Epoch 76/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.445, loss=0.445]
+Epoch 77/100: 100%|█████████████| 352/352 [02:49<00:00,  2.08it/s, cls_loss=0.537, loss=0.537]
+Epoch 78/100:  75%|█████████▋   | 263/352 [02:07<00:42,  2.10it/s, cls_loss=0.556, loss=0.556]
+Validation at 3,502,464 examples: Val Loss=0.5691, Val Acc=0.7400                             
+Epoch 78/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.453, loss=0.453]
+Epoch 79/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.554, loss=0.554]
+Epoch 80/100:  97%|████████████▌| 341/352 [02:43<00:05,  2.10it/s, cls_loss=0.574, loss=0.574]
+Validation at 3,602,560 examples: Val Loss=0.5692, Val Acc=0.7320                             
+Epoch 80/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.618, loss=0.618]
+Epoch 81/100: 100%|███████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.44, loss=0.44]
+Epoch 82/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.512, loss=0.512]
+Epoch 83/100:  19%|███             | 67/352 [00:33<02:15,  2.10it/s, cls_loss=0.56, loss=0.56]
+Validation at 3,702,656 examples: Val Loss=0.5692, Val Acc=0.7360                             
+Epoch 83/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.502, loss=0.502]
+Epoch 84/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.472, loss=0.472]
+Epoch 85/100:  41%|█████▎       | 145/352 [01:10<01:38,  2.10it/s, cls_loss=0.535, loss=0.535]
+Validation at 3,802,752 examples: Val Loss=0.5829, Val Acc=0.7240                             
+Epoch 85/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.586, loss=0.586]
+Epoch 86/100: 100%|█████████████| 352/352 [02:48<00:00,  2.09it/s, cls_loss=0.631, loss=0.631]
+Epoch 87/100:  63%|████████▏    | 223/352 [01:47<01:01,  2.10it/s, cls_loss=0.628, loss=0.628]
+Validation at 3,902,848 examples: Val Loss=0.5699, Val Acc=0.7450                             
+Epoch 87/100: 100%|███████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.55, loss=0.55]
+Epoch 88/100: 100%|█████████████| 352/352 [02:49<00:00,  2.08it/s, cls_loss=0.522, loss=0.522]
+Epoch 89/100:  86%|███████████  | 301/352 [02:26<00:24,  2.06it/s, cls_loss=0.591, loss=0.591]
+Validation at 4,002,944 examples: Val Loss=0.5533, Val Acc=0.7440                             
+Epoch 89/100: 100%|█████████████| 352/352 [02:54<00:00,  2.02it/s, cls_loss=0.694, loss=0.694]
+Epoch 90/100: 100%|█████████████| 352/352 [02:52<00:00,  2.04it/s, cls_loss=0.618, loss=0.618]
+Epoch 91/100: 100%|█████████████| 352/352 [02:51<00:00,  2.06it/s, cls_loss=0.462, loss=0.462]
+Epoch 92/100:   8%|█             | 27/352 [00:14<02:37,  2.06it/s, cls_loss=0.681, loss=0.681]
+Validation at 4,103,040 examples: Val Loss=0.5908, Val Acc=0.7270                             
+Epoch 92/100: 100%|███████████████| 352/352 [02:54<00:00,  2.01it/s, cls_loss=0.51, loss=0.51]
+Epoch 93/100: 100%|█████████████| 352/352 [02:50<00:00,  2.06it/s, cls_loss=0.606, loss=0.606]
+Epoch 94/100:  30%|███▉         | 105/352 [00:51<01:57,  2.10it/s, cls_loss=0.559, loss=0.559]
+Validation at 4,203,136 examples: Val Loss=0.5746, Val Acc=0.7350                             
+Epoch 94/100: 100%|█████████████| 352/352 [02:53<00:00,  2.03it/s, cls_loss=0.548, loss=0.548]
+Epoch 95/100: 100%|█████████████| 352/352 [02:51<00:00,  2.06it/s, cls_loss=0.612, loss=0.612]
+Epoch 96/100:  52%|██████▊      | 183/352 [01:29<01:21,  2.07it/s, cls_loss=0.552, loss=0.552]
+Validation at 4,303,232 examples: Val Loss=0.5835, Val Acc=0.7330                             
+Epoch 96/100: 100%|█████████████| 352/352 [02:54<00:00,  2.02it/s, cls_loss=0.552, loss=0.552]
+Epoch 97/100: 100%|█████████████| 352/352 [02:50<00:00,  2.07it/s, cls_loss=0.842, loss=0.842]
+Epoch 98/100:  74%|███████████    | 261/352 [02:06<00:43,  2.08it/s, cls_loss=0.77, loss=0.77]
+Validation at 4,403,328 examples: Val Loss=0.7627, Val Acc=0.6750                             
+Epoch 98/100: 100%|█████████████| 352/352 [02:51<00:00,  2.05it/s, cls_loss=0.819, loss=0.819]
+Epoch 99/100: 100%|█████████████| 352/352 [02:48<00:00,  2.08it/s, cls_loss=0.813, loss=0.813]
+Epoch 100/100:  96%|███████████▌| 339/352 [02:42<00:06,  2.10it/s, cls_loss=0.743, loss=0.743]
+Validation at 4,503,424 examples: Val Loss=0.7056, Val Acc=0.6730                             
+Epoch 100/100: 100%|████████████| 352/352 [02:51<00:00,  2.06it/s, cls_loss=0.624, loss=0.624]
+

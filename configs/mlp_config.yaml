@@ -1,0 +1,19 @@
+# configs/mlp_config.yaml
+
+name: mlp_large_v1
+architecture: mlp
+
+optimizer: AdamW
+learning_rate: 0.001
+batch_size: 128
+num_epochs: 400
+
+model_params:
+  input_dim: 300 # window_size * num_features
+  hidden_dims: [16384, 8192, 4096, 2048, 1024, 1024, 512, 512, 256, 128]
+  num_classes: 2
+  dropout: 0.5
+
+aux_weights:
+  next_step: 0.0
+  masked_value: 0.0

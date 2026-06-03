@@ -2,18 +2,6 @@
 
 
 
-!\[Python](https://img.shields.io/badge/Python-3.8%2B-blue)
-
-!\[PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-red)
-
-!\[PyBaMM](https://img.shields.io/badge/PyBaMM-Physics-green)
-
-!\[Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.3%2B-orange)
-
-!\[License: MIT](https://img.shields.io/badge/License-MIT-success)
-
-
-
 &#x20;📌 Overview
 
 BatterySafety is a scalable, end-to-end machine learning framework designed to detect incipient faults and precursors to thermal runaway in Lithium-ion batteries. Traditional Battery Management Systems (BMS) rely on static thresholds (e.g., $V > 4.2V$) which often fail to detect early-stage degradation. This project utilizes sequential time-series modeling to identify anomalous temporal correlations in Voltage, Current, and Temperature sensor data in real-time.
@@ -168,7 +156,7 @@ python plot\_training\_log.py transformer\_large\_v1
 
 
 
-This project is licensed under the MIT License - see the LICENSE file for
+This project is licensed under the Apache-2.0 License - see the LICENSE file for
 
 details.
 
